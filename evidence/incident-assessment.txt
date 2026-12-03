@@ -1,0 +1,25 @@
+SECURITY INCIDENT ASSESSMENT
+
+Incident: Failed SSH Login Attempts  
+Date: 03 December 2026  
+Host: kachilda
+
+1. INCIDENT DESCRIPTION
+
+A controlled test was conducted to investigate failed SSH authentication attempts. An attempt was made to log in using a non-existent username, "invaliduser".
+
+2. EVIDENCE
+
+Linux system logs recorded the invalid username and failed authentication attempts. Wazuh generated alerts under Rule IDs 5710 and 5503, both with severity level 5.
+
+3. SOURCE
+
+The recorded source IP address was 127.0.0.1, which is the local loopback address. This means the test originated from the same machine.
+
+4. IMPACT
+
+The login attempts were unsuccessful. There is no evidence from this test of unauthorized access or system compromise.
+
+5. CONCLUSION
+
+The Linux logging system and Wazuh successfully detected and recorded the simulated suspicious SSH login activity. The detection process worked as expected.

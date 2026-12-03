@@ -1,0 +1,23 @@
+SECURITY INCIDENT TIMELINE
+Project: Security Incident Investigation and Threat Detection
+Host: kachilda
+Date: 03 December 2026
+
+03:19:45 - SSH received a login attempt using the non-existent username "invaliduser".
+
+03:19:52 - PAM recorded an authentication failure.
+
+03:19:54 - First failed password attempt recorded by SSH.
+
+03:20:06 - Second failed password attempt recorded by SSH.
+
+03:20:18 - SSH connection closed after unsuccessful authentication attempts.
+
+DETECTION:
+Wazuh generated security alerts:
+- Rule 5710: Attempt to log in using a non-existent user.
+- Rule 5503: PAM user login failed.
+
+SOURCE IP: 127.0.0.1
+TARGET SERVICE: SSH
+RESULT: Login unsuccessful.
